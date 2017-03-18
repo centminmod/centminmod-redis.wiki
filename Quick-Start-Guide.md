@@ -6,6 +6,7 @@
 On CentOS 7 based server to install Redis 3.2.8+ Server via Remi YUM repo and install `redis-generator.sh`
 
     git clone https://github.com/centminmod/centminmod-redis
+    cd centminmod-redis
     ./redis-install.sh install
     ./redis-generator.sh prep
 
